@@ -4,6 +4,7 @@
     "slug": "React-native-course",
     "version": "1.0.0",
     "orientation": "portrait",
+    "backgroundColor": "#6E026F",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
